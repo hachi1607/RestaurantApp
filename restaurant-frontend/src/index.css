@@ -1,0 +1,15 @@
+* {
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    background: #F7F9FF;
+    color: #1a1a2e;
+  }
+
+  html, body, #root {
+    overflow-x: hidden;
+    max-width: 100%;
+  }

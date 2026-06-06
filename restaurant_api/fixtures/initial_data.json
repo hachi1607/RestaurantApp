@@ -1,0 +1,18 @@
+[
+  {"model": "menu.category", "pk": 1, "fields": {"name": "Pizza", "description": "Klasyczne włoskie pizze", "order": 1}},
+  {"model": "menu.category", "pk": 2, "fields": {"name": "Makarony", "description": "Świeże makarony włoskie", "order": 2}},
+  {"model": "menu.category", "pk": 3, "fields": {"name": "Desery", "description": "Słodkie zakończenie posiłku", "order": 3}},
+  {"model": "menu.category", "pk": 4, "fields": {"name": "Napoje", "description": "Zimne i ciepłe napoje", "order": 4}},
+
+  {"model": "menu.menuitem", "pk": 1, "fields": {"name": "Pizza Margherita", "description": "Sos pomidorowy, mozzarella, bazylia", "price": "32.00", "category": 1, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 2, "fields": {"name": "Pizza Pepperoni", "description": "Sos pomidorowy, mozzarella, pepperoni", "price": "38.00", "category": 1, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 3, "fields": {"name": "Pizza Quattro Stagioni", "description": "Szynka, pieczarki, karczochy, oliwki", "price": "40.00", "category": 1, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 4, "fields": {"name": "Spaghetti Bolognese", "description": "Makaron spaghetti z sosem mięsnym", "price": "34.00", "category": 2, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 5, "fields": {"name": "Tagliatelle z łososiem", "description": "Makaron tagliatelle, łosoś, śmietana, koper", "price": "42.00", "category": 2, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 6, "fields": {"name": "Penne Arrabiata", "description": "Makaron penne w pikantnym sosie pomidorowym", "price": "30.00", "category": 2, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 7, "fields": {"name": "Tiramisu", "description": "Klasyczny włoski deser z mascarpone", "price": "18.00", "category": 3, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 8, "fields": {"name": "Panna Cotta", "description": "Deser śmietankowy z sosem malinowym", "price": "16.00", "category": 3, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 9, "fields": {"name": "Coca-Cola 0.33l", "description": "Zimna Coca-Cola", "price": "8.00", "category": 4, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 10, "fields": {"name": "Woda mineralna 0.5l", "description": "Woda niegazowana lub gazowana", "price": "6.00", "category": 4, "is_available": true, "image": ""}},
+  {"model": "menu.menuitem", "pk": 11, "fields": {"name": "Sok pomarańczowy", "description": "Świeżo wyciskany sok pomarańczowy", "price": "10.00", "category": 4, "is_available": true, "image": ""}}
+]
