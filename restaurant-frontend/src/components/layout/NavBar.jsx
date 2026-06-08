@@ -60,6 +60,7 @@ function Navbar() {
     {user?.role === 'ADMIN' && (
       <Link to="/admin" style={linkStyle('/admin')}>Admin</Link>
     )}
+        <Link to="/account" style={linkStyle('/account')}>Konto</Link>
     <span style={{ fontSize: '13px', color: '#555', whiteSpace: 'nowrap' }}>
       Cześć, {user?.name?.split(' ')[0]}
     </span>

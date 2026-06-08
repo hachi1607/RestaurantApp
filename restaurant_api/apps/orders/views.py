@@ -40,7 +40,7 @@ class OrderStatusUpdateView(generics.UpdateAPIView):
     def patch(self, request, *args, **kwargs):
         order = self.get_object()
         new_status = kwargs.get("status")
-        valid_statuses = ["PENDING", "ACCEPTED", "IN_DELIVERY", "DONE"]
+        valid_statuses = ["PENDING", "ACCEPTED", "IN_DELIVERY", "DONE", "CANCELLED"]
         if new_status not in valid_statuses:
             return Response(
                 {"error": f"Nieprawidłowy status. Dostępne: {valid_statuses}"},

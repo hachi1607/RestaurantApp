@@ -7,6 +7,7 @@ class OrderStatus(models.TextChoices):
     ACCEPTED = "ACCEPTED", "Przyjęte"
     IN_DELIVERY = "IN_DELIVERY", "W dostawie"
     DONE = "DONE", "Zrealizowane"
+    CANCELLED = "CANCELLED", "Anulowane"
 
 
 class Order(models.Model):
